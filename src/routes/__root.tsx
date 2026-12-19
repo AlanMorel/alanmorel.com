@@ -12,6 +12,12 @@ export const Route = createRootRoute({
         return { theme };
     },
     head: () => ({
+        meta: [
+            {
+                name: "robots",
+                content: "noindex"
+            }
+        ],
         links: [
             {
                 rel: "stylesheet",
