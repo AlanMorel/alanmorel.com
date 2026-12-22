@@ -209,42 +209,6 @@
             ]
         },
         {
-            "name": "Mixcurb",
-            "slug": "mixcurb",
-            "background": "#2256ef",
-            "darkBackground": "#000f39",
-            "theme": "light",
-            "date": "December 2019",
-            "description": "Mixcurb is an online destination to discover, buy, and sell music and beats. Create a store, discover great new music, and connect with a community of musicians, producers, writers, and music-lovers.",
-            "images": 3,
-            "technologies": [
-                "TypeScript",
-                "Vue",
-                "Vuex",
-                "Vue Router",
-                "Docker",
-                "PHP",
-                "PostgreSQL",
-                "Node",
-                "JavaScript",
-                "HTML",
-                "CSS",
-                "Sass",
-                "Stripe",
-                "PayPal",
-                "AWS S3",
-                "AWS CloudFront",
-                "AWS Route 53"
-            ],
-            "platforms": ["Web"],
-            "links": [
-                {
-                    "name": "Mixcurb.com",
-                    "url": "https://mixcurb.com/"
-                }
-            ]
-        },
-        {
             "name": "Aria",
             "slug": "aria",
             "background": "#414caf",
@@ -259,24 +223,6 @@
                 {
                     "name": "Open Source on Github",
                     "url": "https://github.com/AlanMorel/aria"
-                }
-            ]
-        },
-        {
-            "name": "Solaxia Online (Java)",
-            "slug": "solaxia",
-            "background": "#88a0d6",
-            "darkBackground": "#3c4f7a",
-            "theme": "dark",
-            "date": "May 2017",
-            "description": "Solaxia Online is an 2D side-scroller MMORPG with the core written in Java and the scripts in Python.",
-            "images": 5,
-            "technologies": ["Java", "libGDX", "Python"],
-            "platforms": ["Windows", "Mac", "Linux"],
-            "links": [
-                {
-                    "name": "Download for Windows",
-                    "url": "/downloads/solaxia.zip"
                 }
             ]
         },
@@ -383,46 +329,6 @@
             ]
         },
         {
-            "name": "Metro Navigator",
-            "slug": "metronavigator",
-            "background": "#1d4f88",
-            "darkBackground": "#1a3c66",
-            "theme": "light",
-            "date": "February 2014",
-            "description": "Find the shortest routes between two stations, read the statuses of train lines and view the official map. It is extremely useful for both experienced riders and newcomers to the MTA.",
-            "images": 2,
-            "technologies": ["C#", ".NET"],
-            "platforms": ["Windows"],
-            "links": [
-                {
-                    "name": "Download for Windows",
-                    "url": "/downloads/metronavigator.zip"
-                }
-            ]
-        },
-        {
-            "name": "Chainball",
-            "slug": "chainball",
-            "background": "#f5406b",
-            "darkBackground": "#a31f3d",
-            "theme": "light",
-            "date": "July 2014",
-            "description": "Build yourself a chain as you navigate the endless stream of circles. Hit the blue and green circles while avoiding the red and gray ones to score as high as you can. Brag to your friends and challenge them to score higher than you!",
-            "images": 3,
-            "technologies": ["Java", "libGDX"],
-            "platforms": ["Android"],
-            "links": [
-                {
-                    "name": "Google Play Store",
-                    "url": "https://play.google.com/store/apps/details?id=com.luminositygames.chainball.android"
-                },
-                {
-                    "name": "Open Source on Github",
-                    "url": "https://github.com/AlanMorel/chainball"
-                }
-            ]
-        },
-        {
             "name": "Wave Warriors",
             "slug": "wavewarriors",
             "background": "#f2ba00",
@@ -464,9 +370,9 @@
         },
         {
             "name": "Catchpoint User Experience",
-            "slug": "websee",
-            "background": "#006ad4",
-            "darkBackground": "#0051a3",
+            "slug": "catchpoint-user-experience",
+            "background": "#00668b",
+            "darkBackground": "#00445d",
             "theme": "light",
             "date": "August 2015",
             "description": "Catchpoint User Experience allows you to easily see performance attributes of websites as you browse the web. Quickly identify how long a page took to load, the size of the page in bytes, if any requests caused bottlenecks, the number of hosts that served content, and details about the type of files delivered.",
@@ -521,64 +427,6 @@
             ]
         },
         {
-            "name": "Balloon Frenzy!",
-            "slug": "balloonfrenzy",
-            "background": "#0077ff",
-            "darkBackground": "#0052b4",
-            "theme": "light",
-            "date": "August 2011",
-            "description": "Start off with one balloon and soon end up with many! Every 5 levels unlocks another balloon so things will become interesting real quick! Your goal is to obtain as high of a score as possible.",
-            "images": 3,
-            "technologies": ["Java", "PHP"],
-            "platforms": ["Android"],
-            "links": [
-                {
-                    "name": "Google Play Store",
-                    "url": "https://play.google.com/store/apps/details?id=com.sharpacex.BalloonFrenzy"
-                }
-            ]
-        },
-        {
-            "name": "Danger Zone",
-            "slug": "dangerzone",
-            "background": "#715abc",
-            "darkBackground": "#4c3a7e",
-            "theme": "light",
-            "date": "June 2012",
-            "description": "Your job is simple. Survive. With just your jumping and ducking skills at your disposal, you will need to avoid incoming missiles to keep yourself alive. The longer you can stay alive, the more score you will earn! At the end of the game your performance will be ranked from an (A+) to and (F-)!",
-            "images": 3,
-            "technologies": ["Java", "PHP"],
-            "platforms": ["Android", "Windows"],
-            "links": [
-                {
-                    "name": "Download for Windows",
-                    "url": "/downloads/dangerzone.zip"
-                },
-                {
-                    "name": "Google Play Store",
-                    "url": "https://play.google.com/store/apps/details?id=com.sharpacex.dangerzone"
-                }
-            ]
-        },
-        {
-            "name": "Flash",
-            "slug": "flash",
-            "background": "#781ab5",
-            "darkBackground": "#4e0f7a",
-            "theme": "light",
-            "date": "March 2014",
-            "description": "If you want to have the benefits of physical flash cards with the flexibility and convenience of a program on your computer then Flash is the right program for you. Using Flash, you will be able to create flash cards in which you can use to study for your next final, midterm, or anything you\u2019d like!",
-            "images": 3,
-            "technologies": ["C#", ".NET"],
-            "platforms": ["Windows"],
-            "links": [
-                {
-                    "name": "Download for Windows",
-                    "url": "/downloads/flash.zip"
-                }
-            ]
-        },
-        {
             "name": "Pok\u00e9mon: SacredFire",
             "slug": "sacredfire",
             "background": "#c84000",
@@ -605,78 +453,6 @@
                 {
                     "name": "Visual Boy Advance",
                     "url": "https://sourceforge.net/projects/vba/"
-                }
-            ]
-        },
-        {
-            "name": "Khaos Map",
-            "slug": "khaos",
-            "background": "#355d2a",
-            "darkBackground": "#1f3a17",
-            "theme": "light",
-            "date": "June 2013",
-            "description": "This program allows you to easily to create and modify maps for the now-canceled game, Khaos Online. Places tiles, switch tilesets, save and load maps with ease.",
-            "images": 1,
-            "technologies": ["C#", ".NET"],
-            "platforms": ["Windows"],
-            "links": [
-                {
-                    "name": "Download for Windows",
-                    "url": "/downloads/khaos.zip"
-                }
-            ]
-        },
-        {
-            "name": "Quadratix",
-            "slug": "quadratix",
-            "background": "#515151",
-            "darkBackground": "#2d2d2d",
-            "theme": "light",
-            "date": "October 2013",
-            "description": "Need help FOILing? Wish you could easily factor your quadratics? Want to figure out the distance and slope between two points? Look no further than Quadratix!",
-            "images": 1,
-            "technologies": ["C#", ".NET"],
-            "platforms": ["Windows"],
-            "links": [
-                {
-                    "name": "Download for Windows",
-                    "url": "/downloads/quadratix.zip"
-                }
-            ]
-        },
-        {
-            "name": "Alancryption",
-            "slug": "alancryption",
-            "background": "#e69806",
-            "darkBackground": "#a66e00",
-            "theme": "dark",
-            "date": "June 2013",
-            "description": "Tired of the NSA reading your conversations? Want a way to ensure your text is unreadable to humans? Look no further than Alancryption! Instantaneously encrypt any text then easily convert it back to its original form.",
-            "images": 1,
-            "technologies": ["C#", ".NET"],
-            "platforms": ["Windows"],
-            "links": [
-                {
-                    "name": "Download for Windows",
-                    "url": "/downloads/alancryption.zip"
-                }
-            ]
-        },
-        {
-            "name": "Prime Factorizer",
-            "slug": "prime",
-            "background": "#aaa",
-            "darkBackground": "#444",
-            "theme": "dark",
-            "date": "September 2013",
-            "description": "This program does what its name implies; it prime factorizes any number you put into it. It\u2019s that simple. Enter a number and it spits out all the factors that make up that number.",
-            "images": 1,
-            "technologies": ["C#", ".NET"],
-            "platforms": ["Windows"],
-            "links": [
-                {
-                    "name": "Download for Windows",
-                    "url": "/downloads/prime.zip"
                 }
             ]
         }
